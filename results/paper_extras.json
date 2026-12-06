@@ -1,0 +1,32 @@
+{
+ "year_min": 2011,
+ "year_max": 2026,
+ "nA": 353,
+ "nM": 3261,
+ "vektor": {
+  "insider": 285,
+  "credential": 58,
+  "misconfiguration": 21,
+  "lebih_dari_satu": 12,
+  "tanpa_label": 2
+ },
+ "konferensi_A": 0.6770538243626062,
+ "konferensi_M": 0.5961361545538179,
+ "growth_A": 0.20749479537929472,
+ "growth_M": 0.2886770575480546,
+ "indikasi_ML": {
+  "A": 0,
+  "M": 157
+ },
+ "tdi_cloud_seed": [
+  1.03,
+  1.254,
+  1.122,
+  1.104,
+  2.116
+ ],
+ "tdi_cloud_seed_mean": 1.3252484162446663,
+ "tdi_cloud_seed_sd": 0.44938754065625286,
+ "tdi_cloud_seed_pos": 5,
+ "cloud_topic_idx": 1
+}

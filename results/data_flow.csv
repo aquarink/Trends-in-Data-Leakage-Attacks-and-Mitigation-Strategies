@@ -1,0 +1,16 @@
+korpus,tahap,n
+serangan,ekspor Scopus,357
+serangan,punya abstrak,356
+serangan,bukan ringkasan prosiding,356
+serangan,memuat istilah keamanan (penapisan relevansi),356
+serangan,dedup DOI + judul ternormalisasi,354
+serangan,abstrak > 50 kata (tanpa ekor hak cipta),353
+serangan,tahun 2011-2026,353
+mitigasi,ekspor Scopus,4086
+mitigasi,punya abstrak,4083
+mitigasi,bukan ringkasan prosiding,4083
+mitigasi,memuat istilah keamanan (penapisan relevansi),3506
+mitigasi,dedup DOI + judul ternormalisasi,3496
+mitigasi,abstrak > 50 kata (tanpa ekor hak cipta),3491
+mitigasi,tahun 2011-2026,3491
+mitigasi,lepas dari korpus serangan (irisan 230),3261

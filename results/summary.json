@@ -1,0 +1,58 @@
+{
+ "serangan": {
+  "k": 5,
+  "n": 353,
+  "c_v_mean": 0.46747711401246955,
+  "c_v_sd": 0.015390379529898355,
+  "overlap": 0.6759999999999999
+ },
+ "gabungan": {
+  "k": 4,
+  "n": 3614,
+  "c_v_mean": 0.5436200265038329,
+  "c_v_sd": 0.0032709034526577064,
+  "overlap": 0.7899999999999999
+ },
+ "env": {
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "pandas": "3.0.6",
+  "sklearn": "1.9.1",
+  "gensim": "4.4.0",
+  "spacy": "3.8.18",
+  "bertopic": "0.17.4"
+ },
+ "cfg": {
+  "attack_csv": "data_2026/attack_2026-12-04.csv",
+  "mitigation_csv": "data_2026/mitigation_2026-12-04.csv",
+  "year_min": 2011,
+  "year_max": 2026,
+  "min_words": 50,
+  "security_filter": true,
+  "k_grid": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "sweep_seeds": [
+   0,
+   42
+  ],
+  "seeds": [
+   0,
+   10,
+   42,
+   100,
+   123
+  ],
+  "n_boot": 1000,
+  "bertopic_seeds": [
+   0,
+   42,
+   123
+  ]
+ }
+}

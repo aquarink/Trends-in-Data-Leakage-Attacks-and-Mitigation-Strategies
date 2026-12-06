@@ -1,0 +1,12 @@
+# Raw Scopus exports (not redistributed due to Scopus licensing terms)
+data_2026/
+*.csv
+!results/*.csv
+
+# Caches, virtual environments, and OS files
+review/cache/
+review/out_*/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

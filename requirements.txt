@@ -1,0 +1,18 @@
+# Lingkungan reproduksi lab (Intel macOS: torch maksimal 2.2.2 -> numpy<2)
+numpy<2
+pandas
+scipy
+scikit-learn
+matplotlib
+spacy>=3.7,<3.9
+gensim>=4.3
+torch==2.2.2
+sentence-transformers==3.4.1
+transformers==4.46.3
+bertopic
+umap-learn
+hdbscan
+wordcloud
+statsmodels
+numba==0.60.0
+llvmlite==0.43.0
